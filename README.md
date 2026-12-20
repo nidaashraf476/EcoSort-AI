@@ -3,8 +3,8 @@
 **AI-powered waste sorting, recycling guidance, DIY upcycle coach, and CO₂ savings tracker** built for **Arbiter Hacks V1**.
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub-EcoSort--AI-181717?style=for-the-badge&logo=github)](https://github.com/nidaashraf476/EcoSort-AI)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-059669?style=for-the-badge&logo=googlechrome)](https://YOUR-DEPLOYED-LINK-HERE)
-[![Demo Video](https://img.shields.io/badge/Watch-Demo%20Video-FF0000?style=for-the-badge&logo=youtube)](https://YOUR-DEMO-VIDEO-LINK-HERE)
+
+[![Demo Video](https://img.shields.io/badge/Watch-Demo%20Video-FF0000?style=for-the-badge&logo=youtube)](https://youtu.be/kwKYAm8QuW8)
 
 ---
 
